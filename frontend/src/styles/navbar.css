@@ -1,0 +1,117 @@
+/* Barra principal */
+.navbar{
+    background: linear-gradient(
+        90deg,
+        #0f172a,
+        #1e293b
+    );
+
+    height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 40px;
+
+    border-top: 3px solid #2e7d32;
+    border-bottom: 3px solid #ffc107;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,.3);
+}
+
+/* Contenedor logo */
+.logo-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Logo imagen */
+.logo-img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    border:2px solid #ffc107;
+    padding:3px;
+    background:white;
+}
+
+/* Texto logo */
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Menú */
+.nav-menu{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Links */
+.nav-link{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+
+    padding: 10px 15px;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: all .3s ease;
+}
+
+/* Hover */
+.nav-link:hover{
+    background: rgba(255,255,255,.1);
+    color: #ffc107;
+}
+
+/* Página activa */
+.nav-link.active{
+    background: #ffc107;
+    color: #000000;
+}
+
+/* Responsive */
+@media (max-width: 768px){
+
+    .navbar{
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .logo-container{
+        justify-content: center;
+    }
+
+    .nav-menu{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .nav-menu li{
+        flex: 1 1 140px;
+        max-width: 180px;
+    }
+
+    .nav-link{
+        display: block;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

@@ -1,0 +1,56 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(
+    135deg,
+    #0f2027,
+    #203a43,
+    #2c5364);
+}
+
+.login-container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    width:400px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.login-box h1{
+    color:#0f2027;
+    margin-bottom:25px;
+}
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.btn-polmil{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#ffc107;
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-polmil:hover{
+    background:#ff9800;
+    transform:scale(1.03);
+}

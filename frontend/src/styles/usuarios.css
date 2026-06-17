@@ -1,0 +1,23 @@
+.usuarios-container{
+    padding:20px;
+}
+
+.usuario-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+}
+
+.badge-admin{
+    background:#2563eb;
+    color:white;
+    padding:6px 12px;
+    border-radius:15px;
+}
+
+.badge-vendedor{
+    background:#16a34a;
+    color:white;
+    padding:6px 12px;
+    border-radius:15px;
+}

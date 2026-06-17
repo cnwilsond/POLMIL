@@ -1,0 +1,12 @@
+.footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+    border-top:3px solid #facc15;
+}
+
+.footer h5{
+    color:#facc15;
+}
